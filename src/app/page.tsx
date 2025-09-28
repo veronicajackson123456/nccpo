@@ -1,5 +1,4 @@
 import ConstructionSectors from "./components/ConstructionSectors";
-import Consultation from "./components/Consultation";
 import ContactSection from "./components/ContactSection";
 import Hero from "./components/Hero";
 import ServicesComponent from "./components/ServiceComponent";
@@ -13,7 +12,6 @@ export default function Home() {
       <ConstructionSectors />
       <ServicesComponent />
       <WhyChooseUsComponent />
-      <Consultation />
       <WorkProcess />
       <ContactSection />
       {/* Add other sections later */}
