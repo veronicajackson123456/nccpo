@@ -21,7 +21,6 @@ const PrivacyPolicy = () => {
         </p>
         <h2 className="text-2xl font-semibold mt-8 mb-2">1. Who We Are</h2>
         <p className="mb-4">
-          <strong>NCCPO Ltd</strong><br />
           Tristan Marsh
               Trading As NCCPO
               197A KINGSTON ROAD

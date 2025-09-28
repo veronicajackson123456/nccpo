@@ -51,7 +51,7 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="mt-10 border-t border-gray-700 pt-6 text-center text-xs text-gray-400">
-        &copy; {new Date().getFullYear()} NCCPO. Company Number 16242818. All rights reserved.
+        &copy; {new Date().getFullYear()} NCCPO. All rights reserved.
       </div>
     </footer>
   );
