@@ -35,13 +35,11 @@ const Footer = () => {
           <h3 className="text-lg font-semibold mb-4 text-yellow-400">Contact Info</h3>
           <div className="bg-blue-800/20 p-4 rounded-lg backdrop-blur-sm">
             <div className="text-blue-100 space-y-1 text-sm">
-              <p className="font-medium text-white">NCCPO LTD</p>
               <p>Tristan Marsh</p>
               <p>Trading As NCCPO</p>
               <p>197A KINGSTON ROAD</p>
               <p>EPSOM
               KTI9 0AB</p>
-              <p className="pt-2">Company No: 16545602</p>
               <div className="flex items-center gap-2 pt-1">
                 <Mail size={14} className="text-yellow-400" />
                 <p>Tel: 07832 665449</p>

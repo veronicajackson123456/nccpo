@@ -4,14 +4,7 @@ import { Calendar, Building, User, DollarSign, Award, Users } from "lucide-react
 import Image from "next/image";
 
 const Consultation = () => {
-  const stats = [
-    { icon: <Calendar />, value: "20+", label: "Years Experience" },
-    { icon: <Building />, value: "229", label: "Projects Completed" },
-    { icon: <User />, value: "720", label: "Contractors Appointed" },
-    { icon: <DollarSign />, value: "220M", label: "Worth Projects Managed" },
-    { icon: <Award />, value: "12+", label: "Accreditations RICS CIAT" },
-    { icon: <Users />, value: "50+", label: "Team Members" },
-  ];
+  
 
   return (
     <section className="min-h-screen flex flex-col md:flex-row items-center justify-between px-4 py-12 bg-white">
@@ -41,16 +34,7 @@ const Consultation = () => {
           A Construction Consultant UK That {COMPANY_DETAILS.name}
         </h1>
         <div className="grid grid-cols-2 gap-6">
-          {stats.map((stat, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-xl shadow-md p-4 border border-gray-200 hover:shadow-lg transition-shadow"
-            >
-              <div className="text-4xl mb-2 text-blue-800">{stat.icon}</div>
-              <p className="text-2xl font-bold text-yellow-600">{stat.value}</p>
-              <p className="text-gray-600">{stat.label}</p>
-            </div>
-          ))}
+          
         </div>
       </div>
     </section>

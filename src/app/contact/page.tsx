@@ -88,7 +88,7 @@ const ContactPage = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-lg text-[#0c2e57]">Call Us</h3>
-                    <p className="text-gray-600">+44 7979 201706</p>
+                    <p className="text-gray-600">07832 665449</p>
                   </div>
                 </div>
 
