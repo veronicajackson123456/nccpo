@@ -8,7 +8,7 @@ const TermsAndConditions = () => {
       <h1 className="text-4xl font-bold mb-6 text-center">Terms and Conditions</h1>
 
       <p className="mb-4">
-        These Terms and Conditions (&quot;Terms&quot;) govern your use of the website operated by NCCPO Ltd, located at 1 Brockehurst Mews, Northampton, SK10 2GY, with company number 16242818 and telephone number +44 7979 201706.
+        These Terms and Conditions (&quot;Terms&quot;) govern your use of the website operated by NCCPO Ltd, located at 1 Brockehurst Mews, Northampton, SK10 2GY, and telephone number +44 7979 201706.
       </p>
 
       <h2 className="text-2xl font-semibold mt-8 mb-2">1. Introduction</h2>
