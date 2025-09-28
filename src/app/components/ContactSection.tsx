@@ -70,7 +70,7 @@ const ContactSection = () => {
           </h2>
           
           <p className="text-lg leading-relaxed max-w-md text-blue-100">
-            Looking for an experienced construction consultant? We'll always offer the best solutions tailored to your project's needs and requirements.
+            Looking for n experienced construction consultant? Tristan Marsh will always offer the best solutions tailored to your project's needs and requirements.
           </p>
 
         
