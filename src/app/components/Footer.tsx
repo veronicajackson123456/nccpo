@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
         {/* Company Info */}
         <div>
-          <h1 className="text-2xl font-bold text-yellow-400 mb-4">BCPO</h1>
+          <h1 className="text-2xl font-bold text-yellow-400 mb-4">NCCPO</h1>
           <p className="text-sm text-gray-300">
             A multi-disciplined construction consultancy delivering top-quality services across the UK.
           </p>
@@ -30,30 +30,30 @@ const Footer = () => {
                 Terms & Conditions</Link></li>
           </ul>
         </div>
-
-        {/* Contact Info */}
-        <div>
+    {/* Contact Info */}
+<div>
           <h3 className="text-lg font-semibold mb-4 text-yellow-400">Contact Info</h3>
-          <ul className="space-y-3 text-sm">
-            <li className="flex items-start gap-2">
-              <Phone size={16} className="mt-1 text-yellow-400" />
-              +44 7979 201706
-            </li>
-            <li className="flex items-start gap-2">
-              <MapPin size={16} className="mt-1 text-yellow-400" />
-              1 Brockehurst Mews, Macclesfield, SK10 2GY, United Kingdom
-            </li>
-            <li className="flex items-start gap-2">
-              <Mail size={16} className="mt-1 text-yellow-400" />
-              nccpo@contractor.net
-            </li>
-          </ul>
+          <div className="bg-blue-800/20 p-4 rounded-lg backdrop-blur-sm">
+            <div className="text-blue-100 space-y-1 text-sm">
+              <p className="font-medium text-white">NCCPO LTD</p>
+              <p>Tristan Marsh</p>
+              <p>Trading As NCCPO</p>
+              <p>197A KINGSTON ROAD</p>
+              <p>EPSOM
+              KTI9 0AB</p>
+              <p className="pt-2">Company No: 16545602</p>
+              <div className="flex items-center gap-2 pt-1">
+                <Mail size={14} className="text-yellow-400" />
+                <p>Tel: 07832 665449</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
       {/* Copyright */}
       <div className="mt-10 border-t border-gray-700 pt-6 text-center text-xs text-gray-400">
-        &copy; {new Date().getFullYear()} BCPO. Company Number 16242818. All rights reserved.
+        &copy; {new Date().getFullYear()} NCCPO. Company Number 16242818. All rights reserved.
       </div>
     </footer>
   );

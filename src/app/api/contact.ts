@@ -33,7 +33,7 @@ export default async function handler(
     // Email content
     const mailOptions = {
       from: process.env.EMAIL_FROM,
-      to: 'nccpo@contractor.net',
+      to: 'nccfo@contractor.net',
       subject: `New Contact Form Submission from ${name}`,
       text: `
         Name: ${name}

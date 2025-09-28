@@ -69,7 +69,7 @@ const BidWriting = () => {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Bid & Tender Writing Services</h1>
             <p className="text-lg md:text-xl leading-relaxed mb-8">
-              Transform your tender responses into winning proposals with NCCPO's expert bid writing services. 
+              Transform your tender responses into winning proposals with NCCPO's expert bid writing services.
               We help businesses secure more contracts with compelling, compliant, and persuasive bid submissions.
             </p>
             <Link 
@@ -89,8 +89,8 @@ const BidWriting = () => {
         <div className="mb-16">
           <h2 className="text-3xl font-bold mb-6">Expert Bid Writing That Delivers Results</h2>
           <p className="text-lg leading-relaxed mb-6">
-            Struggling to win tenders or secure funding contracts? Let <strong>NCCPO Ltd</strong> take the lead with professionally written, 
-            high-impact bids and tenders. We create tailored responses that highlight your strengths, align with the buyer's 
+            Struggling to win tenders or secure funding contracts? Let <strong>NCCPO Ltd</strong> take the lead with professionally written,
+            high-impact bids and tenders. We create tailored responses that highlight your strengths, align with the buyer's
             requirements, and emphasize value for money.
           </p>
           <p className="text-lg leading-relaxed">

@@ -1,8 +1,8 @@
 export const COMPANY_DETAILS = {
-    name: "BCPO Ltd",
+    name: "NCCFO Ltd",
     phone: "+447979201706",
-    email: "nccpo@contractor.net",
+    email: "nccfo@contractor.net",
     address: "165 WOLVERHAMPTION ROAD WEST, WALSALL, WS2 ODU",
     companyNumber: "16242818",
-    website: "bcpo.cc", // Placeholder; update if new domain exists
+    website: "nccpo.com", // Placeholder; update if new domain exists
   };

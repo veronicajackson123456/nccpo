@@ -8,7 +8,7 @@ import Footer from "./components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "NCCPO Ltd - Construction Consultants",
+  title: "NCCFO Ltd - Construction Consultants",
   description: "Your trusted partner in construction consulting services.",
 };
 

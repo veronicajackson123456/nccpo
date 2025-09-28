@@ -34,7 +34,7 @@ const Navbar = () => {
         {/* Logo Section with gradient background */}
         <div className={`flex items-center ${scrolled ? 'bg-gradient-to-r from-blue-900 to-blue-700' : 'bg-gradient-to-r from-blue-700 to-blue-500'} text-white py-3 px-6 rounded-br-3xl transition-all duration-300`}>
           <div className="font-bold">
-            <div className="text-2xl tracking-wider">BCPO</div>
+            <div className="text-2xl tracking-wider">NCCPO</div>
             <div className="text-xs tracking-widest text-yellow-400">PROCUREMENT & CONSULTANCY</div>
           </div>
         </div>
