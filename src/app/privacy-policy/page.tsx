@@ -5,26 +5,29 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Head>
-        <title>Privacy Policy | NCCFO Ltd</title>
+        <title>Privacy Policy | NCCPO Ltd</title>
         <meta
           name="description"
-          content="Read the Privacy Policy of NCCFO Ltd."
+          content="Read the Privacy Policy of NCCPO Ltd."
         />
       </Head>
       <main className="max-w-4xl mx-11 py-10 mt-7 text-gray-800">
         <h1 className="text-4xl font-bold mb-6">Privacy Policy</h1>
         <p className="mb-4">
           This Privacy Policy applies between you, the user of this website, and
-          <strong> NCCFO Ltd</strong>, the owner and provider of this website.
-          NCCFO Ltd takes your privacy seriously and is committed to safeguarding
+          <strong> NCCPO Ltd</strong>, the owner and provider of this website.
+          NCCPO Ltd takes your privacy seriously and is committed to safeguarding
           your personal data.
         </p>
         <h2 className="text-2xl font-semibold mt-8 mb-2">1. Who We Are</h2>
         <p className="mb-4">
-          <strong>NCCFO Ltd</strong><br />
-          1 Brockehurst Mews, Northampton, SK10 2GY, UK<br />
-          Tel: +44 7979 201706<br />
-          Email: info@nccfo.co.uk
+          <strong>NCCPO Ltd</strong><br />
+          Tristan Marsh
+              Trading As NCCPO
+              197A KINGSTON ROAD
+              EPSOM
+              KTI9 0AB
+          Email: Nccpo@engineer.com
         </p>
 
         <h2 className="text-2xl font-semibold mt-8 mb-2">2. What Information We Collect</h2>
@@ -84,7 +87,7 @@ const PrivacyPolicy = () => {
           <li>Withdraw consent</li>
         </ul>
         <p className="mb-4">
-          To exercise your rights, contact us at: info@nccfo.co.uk
+          To exercise your rights, contact us at: Nccpo@engineer.com
         </p>
 
         <h2 className="text-2xl font-semibold mt-8 mb-2">

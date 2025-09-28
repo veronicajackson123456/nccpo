@@ -77,7 +77,7 @@ const ContactSection = () => {
             <div className="bg-blue-800/30 p-4 rounded-lg backdrop-blur-sm">
               <h4 className="font-semibold text-yellow-400 mb-2">Company Details</h4>
               <div className="text-blue-100 space-y-1">
-                <p className="font-medium">NCCFO LTD</p>
+                <p className="font-medium">NCCPO LTD</p>
                 <p>6 St Katherines Street</p>
                 <p>Northampton</p>
                 <p>NN1 7HD</p>
