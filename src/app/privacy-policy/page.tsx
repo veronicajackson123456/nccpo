@@ -25,7 +25,7 @@ const PrivacyPolicy = () => {
               Trading As NCCPO
               197A KINGSTON ROAD
               EPSOM
-              KTI9 0AB
+              KTI9 0AB
           Email: Nccpo@engineer.com
         </p>
 

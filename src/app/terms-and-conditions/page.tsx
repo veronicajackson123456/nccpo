@@ -8,7 +8,11 @@ const TermsAndConditions = () => {
       <h1 className="text-4xl font-bold mb-6 text-center">Terms and Conditions</h1>
 
       <p className="mb-4">
-        These Terms and Conditions (&quot;Terms&quot;) govern your use of the website operated by NCCPO, located at 1 Brockehurst Mews, Northampton, SK10 2GY, and telephone number +44 7979 201706.
+        These Terms and Conditions (&quot;Terms&quot;) govern your use of the website operated by NCCPO, located at Tristan Marsh
+                                                    Trading As NCCPO
+                                                    197A KINGSTON ROAD
+                                                    EPSOM
+                                                    KTI9 0AB, and telephone number 07832 665449.
       </p>
 
       <h2 className="text-2xl font-semibold mt-8 mb-2">1. Introduction</h2>
@@ -48,7 +52,11 @@ const TermsAndConditions = () => {
 
       <h2 className="text-2xl font-semibold mt-8 mb-2">8. Contact Information</h2>
       <p className="mb-4">
-        For any questions regarding these Terms, please contact us at +44 7979 201706 or visit us at 1 Brockehurst Mews, Northampton, SK10 2GY.
+        For any questions regarding these Terms, please contact us at +44 7979 201706 or visit us at Tristan Marsh
+                                                    Trading As NCCPO
+                                                    197A KINGSTON ROAD
+                                                    EPSOM
+                                                    KTI9 0AB.
       </p>
     </main>
   );
