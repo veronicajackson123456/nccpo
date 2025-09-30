@@ -52,7 +52,7 @@ const TermsAndConditions = () => {
 
       <h2 className="text-2xl font-semibold mt-8 mb-2">8. Contact Information</h2>
       <p className="mb-4">
-        For any questions regarding these Terms, please contact us at +44 7979 201706 or visit us at Tristan Marsh
+        For any questions regarding these Terms, please contact us at 07832 665449 or visit us at Tristan Marsh
                                                     Trading As NCCPO
                                                     197A KINGSTON ROAD
                                                     EPSOM
