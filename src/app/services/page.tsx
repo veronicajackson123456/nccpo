@@ -122,7 +122,7 @@ const ServicesPage = () => {
             <div className="md:w-3/4 md:pr-12">
               <div className="text-4xl text-[#f7a034] mb-4">"</div>
               <p className="text-xl italic mb-6">
-                NCCPO's consultancy services transformed our procurement processes. Their expertise in supplier sourcing 
+              Tristan Marsh's consultancy services transformed our procurement processes. Their expertise in supplier sourcing 
                 and contract negotiation resulted in significant cost savings and improved supplier performance across our organisation.
               </p>
               <div>

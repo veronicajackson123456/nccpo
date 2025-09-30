@@ -5,18 +5,18 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Head>
-        <title>Privacy Policy | NCCPO Ltd</title>
+        <title>Privacy Policy | NCCPO</title>
         <meta
           name="description"
-          content="Read the Privacy Policy of NCCPO Ltd."
+          content="Read the Privacy Policy of NCCPO."
         />
       </Head>
       <main className="max-w-4xl mx-11 py-10 mt-7 text-gray-800">
         <h1 className="text-4xl font-bold mb-6">Privacy Policy</h1>
         <p className="mb-4">
           This Privacy Policy applies between you, the user of this website, and
-          <strong> NCCPO Ltd</strong>, the owner and provider of this website.
-          NCCPO Ltd takes your privacy seriously and is committed to safeguarding
+          <strong> NCCPO</strong>, the owner and provider of this website.
+          NCCPO takes your privacy seriously and is committed to safeguarding
           your personal data.
         </p>
         <h2 className="text-2xl font-semibold mt-8 mb-2">1. Who We Are</h2>

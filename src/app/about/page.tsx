@@ -5,10 +5,10 @@ import React from 'react';
 const AboutUs = () => {
   return (
     <main className="max-w-5xl mx-auto px-6 py-16 text-[#0c2e57]">
-      <h1 className="text-4xl font-bold mb-6 text-center">About NCCPO Ltd</h1>
+      <h1 className="text-4xl font-bold mb-6 text-center">About NCCPO</h1>
 
       <p className="mb-4">
-        At <strong>NCCPO Ltd</strong>, we are dedicated to providing expert construction consultancy services across both the residential and commercial sectors. Based in Northampton and serving clients across the UK, our company is built on a foundation of professionalism, trust, and a deep commitment to delivering quality on every project.
+        At <strong>NCCPO</strong>, we are dedicated to providing expert construction consultancy services across both the residential and commercial sectors. Based in UK and serving clients across the UK, our company is built on a foundation of professionalism, trust, and a deep commitment to delivering quality on every project.
       </p>
 
       <p className="mb-4">
@@ -20,7 +20,7 @@ const AboutUs = () => {
       </p>
 
       <p className="mb-4">
-        At NCCPO Ltd, we don&apos;t just build projects — we build relationships. Your goals become our mission. Our reputation is rooted in honesty, attention to detail, and the quality of our work.
+        At NCCPO, we don&apos;t just build projects — we build relationships. Your goals become our mission. Our reputation is rooted in honesty, attention to detail, and the quality of our work.
       </p>
 
       <p className="mb-8">
