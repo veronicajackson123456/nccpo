@@ -21,8 +21,6 @@ const Footer = () => {
           <ul className="space-y-2 text-sm">
             <li><Link href="/">Home</Link></li>
             <li><Link href="/about">About Us</Link></li>
-            <li><Link href="/consultancy">Consultancy Services</Link></li>
-            <li><Link href="/building-works">Building Works</Link></li>
             <li><Link href="/contact">Contact Us</Link></li>
             <li><Link href="/privacy-policy" className="hover:underline">
                 Privacy Policy </Link></li>
